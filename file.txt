@@ -1,2 +1,39 @@
 Hello this is my new repositry
 how are you
+
+
+
+git init
+change--->staging+ commit message->>>commit |||||| local repositry
+git push ----> github
+
+git fetch 
+git pull
+git push
+
+git branch <branch name>
+git checkout <branch name>
+
+git stash--->
+
+
+git merge <sub branvch that you want to merge in >
+  2---->1
+  checkout 1st branch and then merge 2 nd 
+
+  1--->2  
+  chekout 2nd branch then merge 1 st
+  
+
+
+  ec2-file>>>ebs(storing device)
+
+
+  ec2 ,ec2,ec2 --->  efs
+
+,,linux--->how to mount volume
+how to login into ec2
+how ssh works
+
+mnode ,react ,json ,efs 
+
